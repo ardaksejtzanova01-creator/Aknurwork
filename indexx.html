@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      display: flex;
+      max-width: 600px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .card img.main {
+      width: 40%;
+      object-fit: cover;
+    }
+
+    .card .content {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .card p {
+      margin: 0 0 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .author {
+      display: flex;
+      flex-direction: column; 
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .author img{
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+    .author span{
+        font-size: 13px;
+        color:black
+    }
+
+        
+
+    </style>
+</head>
+<body>
+   <div class="card">
+    
+    <img class="main" src="images/drawers.jpg" alt="Furniture">
+
+    
+    <div class="content">
+      <div>
+        <h3>Shift the overall look and feel by adding these wonderful touches to furniture in your home</h3>
+        <p>Ever been in a room and felt like something was missing? Perhaps it felt slightly bare and uninviting.</p>
+      </div>
+      <div class="author">
+        <img src="images/avatar-michelle.jpg" alt="Michelle Appleton">
+        <span>Michelle Appleton · 28 Jun 2020</span>
+      </div>
+    </div>
+  </div>
+
+    
+
+
+    </div>
+    
+</body>
+</html>
